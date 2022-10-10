@@ -1,0 +1,1 @@
+Ovaj projekt je izrađen kao jedan od oveza za završavanje tečaja ASP.NET CORE developera na visokom učilištu Algebra. Za potrebe ovog rada korištena je ASP.NET CORE tehnologija te za izradu baze podataka, korišten je SQL Server studio managment 2019.
