@@ -1,0 +1,3 @@
+Za pokretanje ovog web shopa, potrebno je promijeniti kokekciju na vlastitu bazu te nakon toga napraviti update baze kroz konzulu u u VS-u. Update baze radi se pomoću naredbe UPDATE-DATABASE.
+
+Prilikom kreiranja baze, automatski se kreiraju tri kategorije i za svaku kategoriju dva proizvoda kako bi se na primjeru prikazale sve funkcionalnosti i izgled web shopa. Isto tako, nakon toga, potrebno je pokrenuti aplikaciju kako bi se kreirale role i useri koji su također kreirani unutar koda kako bi se mogla isprobati aplikacije te se prikazati funkcionalnosti.
